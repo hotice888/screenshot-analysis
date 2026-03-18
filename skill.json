@@ -1,0 +1,10 @@
+{
+  "name": "screenshot-analysis",
+  "version": "1.0.0",
+  "description": "截图分析技能 - 截取屏幕并发送给用户查看分析",
+  "author": "阿星",
+  "tags": ["screenshot", "vision", "image", "analysis", "tool"],
+  "main": "screenshot_analysis.py",
+  "license": "MIT",
+  "repository": "https://github.com/hotice888/screenshot-analysis"
+}
